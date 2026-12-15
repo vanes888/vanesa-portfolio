@@ -1,1 +1,88 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><meta name="theme-color" content="#111411"/><meta name="description" content="Vanesa Dwi Lestari — Web Developer and Informatics Engineering graduate. Explore web development, NLP projects and professional experience."/><meta property="og:title" content="Vanesa Dwi Lestari — Developer Portfolio"/><meta property="og:description" content="Building thoughtful experiences for the web."/><meta property="og:type" content="website"/><link rel="icon" href="/favicon.svg" type="image/svg+xml"/><title>Vanesa Dwi Lestari — Developer Portfolio</title></head><body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vanesa Dwi Lestari · Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Vanesa Dwi Lestari, Informatics Engineering graduate. Laravel, PHP, MySQL, Docker and React.js.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Onest:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="#top" id="brand"></a>
+      <nav aria-label="Sections">
+        <ul>
+          <li><a href="#fit">Skills</a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <p class="kicker" id="target"></p>
+          <h1 id="name"></h1>
+          <p class="headline" id="headline"></p>
+          <p class="intro" id="intro"></p>
+          <div class="cta" id="cta"></div>
+        </div>
+        <figure class="portrait"><img id="photo" alt="Portrait of Vanesa Dwi Lestari" width="380" height="676"></figure>
+      </section>
+
+      <section class="sect" id="fit" aria-labelledby="fit-h">
+        <h2 id="fit-h">What I work with, and where I used it</h2>
+        <p class="sub">Each skill comes with the work behind it.</p>
+        <div class="fit" id="fit-list" role="table" aria-label="Skills and the work behind them">
+          <div class="fit-head" role="row"><span role="columnheader">Skill</span><span role="columnheader">What I did</span></div>
+        </div>
+      </section>
+
+      <section class="sect" id="stack" aria-labelledby="st-h">
+        <h2 id="st-h">Stack, from screen to database</h2>
+        <div class="stack" id="stack-list"></div>
+      </section>
+
+      <section class="sect" id="experience" aria-labelledby="ex-h">
+        <h2 id="ex-h">Experience</h2>
+        <div id="project-list"></div>
+      </section>
+
+      <section class="sect" id="about" aria-labelledby="ab-h">
+        <h2 id="ab-h">Education and teamwork</h2>
+        <div class="two">
+          <div>
+            <h3 class="mini">Education</h3>
+            <div class="edu" id="edu"></div>
+            <h3 class="mini">Certifications</h3>
+            <ul class="plain" id="certs"></ul>
+          </div>
+          <div>
+            <h3 class="mini">Campus organizations</h3>
+            <ul class="orgs" id="orgs"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" id="contact" aria-labelledby="co-h">
+        <h2 id="co-h">Looking for a developer? Let's talk.</h2>
+        <p class="intro">Email or WhatsApp is the fastest way to reach me. I'm happy to walk through any project in detail.</p>
+        <ul class="contact" id="contact-list"></ul>
+      </section>
+    </main>
+
+    <footer class="foot"><span id="foot-name"></span><span>Built with plain HTML, CSS and JavaScript</span></footer>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
